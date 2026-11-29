@@ -1,0 +1,524 @@
+{
+ "title": "Prema Rani Melchi Williams",
+ "dates": "09 July 1940 — 28 November 2026",
+ "scenes": [
+  {
+   "kind": "title",
+   "dur": 5.5,
+   "tr": "fade",
+   "eyebrow": "IN LOVING MEMORY",
+   "lines": []
+  },
+  {
+   "kind": "portrait",
+   "dur": 8,
+   "tr": "iris",
+   "src": "assets/images/portrait.jpg",
+   "name": "Prema Rani Melchi Williams",
+   "dates": "09 July 1940 — 28 November 2026",
+   "credit": "2021 · Photo courtesy: Camilo Nirmal Jayapet Raphael"
+  },
+  {
+   "kind": "kinetic",
+   "dur": 6,
+   "tr": "rise",
+   "text": "Remembering [[86 years]] of life.",
+   "sub": "A life of [[faith]], [[family]], [[teaching]] and [[fellowship]]."
+  },
+  {
+   "kind": "year",
+   "dur": 7,
+   "tr": "wipe",
+   "label": "A JOURNEY THAT BEGAN IN 1965",
+   "year": "1965",
+   "text": "On [[18 January 1965]], Prema Rani and Melchi Williams were married."
+  },
+  {
+   "kind": "photo",
+   "dur": 8,
+   "tr": "rise",
+   "head": "Together, they shared more than [[six decades]] of married life.",
+   "photo": {
+    "pid": "P09",
+    "src": "assets/images/photos/P09.jpg",
+    "ar": 1.7763,
+    "year": "2018",
+    "event": "At home",
+    "sub": "Mr. and Mrs. Melchi Williams",
+    "courtesy": "Photo courtesy: Mr. Melchi Williams's Facebook page",
+    "focal": [
+     68.8,
+     30.8
+    ]
+   }
+  },
+  {
+   "kind": "kinetic",
+   "dur": 6,
+   "tr": "fade",
+   "text": "Through family, faith and the changing years, their journey [[continued together]]."
+  },
+  {
+   "kind": "stackwords",
+   "dur": 6.5,
+   "tr": "wipe",
+   "label": "A FAMILY ACROSS GENERATIONS",
+   "words": [
+    "A wife.",
+    "A mother.",
+    "A grandmother."
+   ]
+  },
+  {
+   "kind": "cards",
+   "dur": 9,
+   "tr": "rise",
+   "head": "Their children",
+   "cols": 1,
+   "items": [
+    {
+     "n": "1",
+     "t": "Rev. M. Benjamin Inbaraj",
+     "s": "Benny"
+    },
+    {
+     "n": "2",
+     "t": "Mr. Joseph Gnanaraj",
+     "s": "Joe — departed"
+    },
+    {
+     "n": "3",
+     "t": "Ms. Rachel Betty",
+     "s": "Betty"
+    }
+   ]
+  },
+  {
+   "kind": "kinetic",
+   "dur": 6,
+   "tr": "fade",
+   "text": "Through their children and grandchildren, their family grew [[across generations]]."
+  },
+  {
+   "kind": "photo",
+   "dur": 8.5,
+   "tr": "iris",
+   "photo": {
+    "pid": "P04",
+    "src": "assets/images/photos/P04.jpg",
+    "ar": 0.6887,
+    "year": "1999",
+    "event": "Family and friends",
+    "sub": "Left to right: Mr. Melchi Williams, Betty, Rita, Preetha and Mrs. Prema Rani",
+    "courtesy": "Photo courtesy: Ms. Preetha James",
+    "focal": [
+     92.0,
+     39.5
+    ]
+   }
+  },
+  {
+   "kind": "kinetic",
+   "dur": 6.5,
+   "tr": "wipe",
+   "label": "A TEACHER TO GENERATIONS",
+   "text": "Her classroom extended [[beyond the school]].",
+   "chip": "Primary School Teacher · Dasar Elementary School"
+  },
+  {
+   "kind": "cards",
+   "dur": 8.5,
+   "tr": "rise",
+   "head": "In the life of the church",
+   "cols": 2,
+   "items": [
+    {
+     "n": "1",
+     "t": "Sunday School Teacher",
+     "s": ""
+    },
+    {
+     "n": "2",
+     "t": "Vacation Bible School Teacher",
+     "s": ""
+    },
+    {
+     "n": "3",
+     "t": "Sunday School Examiner",
+     "s": ""
+    },
+    {
+     "n": "4",
+     "t": "VBS Inspection Coordinator",
+     "s": ""
+    }
+   ]
+  },
+  {
+   "kind": "photo",
+   "dur": 10,
+   "tr": "iris",
+   "big": "1998",
+   "photo": {
+    "pid": "P07",
+    "src": "assets/images/photos/P07.jpg",
+    "ar": 1.6304,
+    "year": "1998",
+    "event": "Vacation Bible School",
+    "sub": "CSI St. Peter's Church, Dasarpuram. With Rev. J. Gideon Dhyriam, teachers and volunteers.",
+    "courtesy": "Photo courtesy: Mr. Jayapet Raphael",
+    "focal": [
+     31.2,
+     47.5
+    ]
+   }
+  },
+  {
+   "kind": "quote",
+   "dur": 8,
+   "tr": "rise",
+   "text": "I remember her as my Sunday School teacher during the late 1990s.",
+   "by": "Camilo Nirmal Jayapet Raphael"
+  },
+  {
+   "kind": "kinetic",
+   "dur": 6,
+   "tr": "fade",
+   "text": "Her years of teaching became part of the memories of [[generations of children]]."
+  },
+  {
+   "kind": "title",
+   "dur": 7,
+   "tr": "wipe",
+   "eyebrow": "A LIFE ROOTED IN THE CHURCH",
+   "lines": [
+    "CSI St. Peter's Church"
+   ],
+   "chip": "Dasarpuram · Thiruninravur",
+   "sub": "An active member of the Women's Fellowship and a longstanding participant in the life of the congregation."
+  },
+  {
+   "kind": "photo",
+   "dur": 9,
+   "tr": "rise",
+   "big": "1995–1997",
+   "head": "Mr. Melchi Williams served as Pastorate Committee Secretary of CSI Thiruninravur and Dasarpuram Pastorate.",
+   "photo": {
+    "pid": "P01",
+    "src": "assets/images/photos/P01.jpg",
+    "ar": 1.4144,
+    "year": "1995",
+    "event": "Mr. Melchi Williams, Pastorate Committee Secretary, presenting a gift",
+    "sub": "Mr. Harrison John Jayakumar, PC Treasurer, behind him",
+    "courtesy": "Photo courtesy: Mr. Harrison John Jayakumar",
+    "focal": null
+   },
+   "headsmall": true
+  },
+  {
+   "kind": "photo",
+   "dur": 8.5,
+   "tr": "slide",
+   "photo": {
+    "pid": "P02",
+    "src": "assets/images/photos/P02.jpg",
+    "ar": 1.4684,
+    "year": "29 December 1996",
+    "event": "Christmas Celebration",
+    "sub": "Mr. Melchi Williams, PC Secretary, presents a gift to Mrs. Kamala Margret. Mr. J.P. David holds the microphone, with Mr. Josuah Ebenezar beside him.",
+    "courtesy": "Photo courtesy: Mr. Sethurajan",
+    "focal": null
+   }
+  },
+  {
+   "kind": "kinetic",
+   "dur": 6.5,
+   "tr": "wipe",
+   "label": "PRESENT IN THE JOYS OF OTHERS",
+   "text": "Church was more than a place of worship.",
+   "sub": "It was also a [[community of shared lives]]."
+  },
+  {
+   "kind": "photo",
+   "dur": 7.5,
+   "tr": "slide",
+   "photo": {
+    "pid": "P05",
+    "src": "assets/images/photos/P05.jpg",
+    "ar": 1.5907,
+    "year": "1995",
+    "event": "Wedding of Mr. Titus Raja",
+    "sub": "Carrying betrothal gifts",
+    "courtesy": "Photo courtesy: Mr. Titus Raja",
+    "focal": [
+     56.2,
+     30.8
+    ]
+   }
+  },
+  {
+   "kind": "photo",
+   "dur": 7.5,
+   "tr": "slide",
+   "photo": {
+    "pid": "P06",
+    "src": "assets/images/photos/P06.jpg",
+    "ar": 0.697,
+    "year": "1995",
+    "event": "Wedding reception of Mr. Benjamin Raphael and Ms. Jansi",
+    "sub": "Sharing in the celebrations of another family",
+    "courtesy": "Photo courtesy: Ms. Jansi Benjamin",
+    "focal": [
+     70.0,
+     48.1
+    ]
+   }
+  },
+  {
+   "kind": "photo",
+   "dur": 7.5,
+   "tr": "slide",
+   "photo": {
+    "pid": "P08",
+    "src": "assets/images/photos/P08.jpg",
+    "ar": 1.5339,
+    "year": "1999",
+    "event": "Housewarming of Dr. Samuel Jayachandran",
+    "sub": "Another occasion of fellowship and friendship",
+    "courtesy": "Photo courtesy: Ms. Helen Samuel",
+    "focal": [
+     68.8,
+     47.5
+    ]
+   }
+  },
+  {
+   "kind": "kinetic",
+   "dur": 7.5,
+   "tr": "fade",
+   "text": "Her presence is remembered not only through formal responsibilities, but also through the [[ordinary occasions]] that brought families together.",
+   "small": true
+  },
+  {
+   "kind": "photo",
+   "dur": 10,
+   "tr": "iris",
+   "label": "FRIENDSHIPS THAT CONTINUED",
+   "head": "From colleagues to [[lifelong friends]].",
+   "photo": {
+    "pid": "P10",
+    "src": "assets/images/photos/P10.jpg",
+    "ar": 1.3333,
+    "year": "2022",
+    "event": "Visiting her friend, former colleague and fellow church member, Angeline Manohran",
+    "sub": "",
+    "courtesy": "Photo courtesy: Camilo Nirmal Jayapet Raphael",
+    "focal": [
+     56.2,
+     47.5
+    ]
+   }
+  },
+  {
+   "kind": "collage",
+   "dur": 9,
+   "tr": "rise",
+   "label": "ALWAYS TOGETHER",
+   "text": "For many members of the congregation, Mr. and Mrs. Melchi Williams were a familiar sight together.",
+   "years": [
+    "1965",
+    "1999",
+    "2018",
+    "2021"
+   ],
+   "items": [
+    {
+     "pid": "P04",
+     "src": "assets/images/photos/P04.jpg",
+     "ar": 0.6887,
+     "year": "1999",
+     "event": "Family and friends",
+     "sub": "Left to right: Mr. Melchi Williams, Betty, Rita, Preetha and Mrs. Prema Rani",
+     "courtesy": "Photo courtesy: Ms. Preetha James",
+     "focal": [
+      92.0,
+      39.5
+     ]
+    },
+    {
+     "pid": "P09",
+     "src": "assets/images/photos/P09.jpg",
+     "ar": 1.7763,
+     "year": "2018",
+     "event": "At home",
+     "sub": "Mr. and Mrs. Melchi Williams",
+     "courtesy": "Photo courtesy: Mr. Melchi Williams's Facebook page",
+     "focal": [
+      68.8,
+      30.8
+     ]
+    },
+    {
+     "pid": "P14",
+     "src": "assets/images/photos/P14.jpg",
+     "ar": 1.5,
+     "year": "2021",
+     "event": "At the betrothal of Camilo Nirmal Jayapet Raphael",
+     "sub": "Mr. and Mrs. Melchi Williams",
+     "courtesy": "Photo courtesy: Camilo Nirmal Jayapet Raphael",
+     "focal": [
+      74.0,
+      55.0
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "photo",
+   "dur": 9,
+   "tr": "iris",
+   "head": "Through the later years of their lives, they continued attending church services and [[travelling together]].",
+   "tail": "Side by side.",
+   "photo": {
+    "pid": "P14",
+    "src": "assets/images/photos/P14.jpg",
+    "ar": 1.5,
+    "year": "2021",
+    "event": "At the betrothal of Camilo Nirmal Jayapet Raphael",
+    "sub": "Mr. and Mrs. Melchi Williams",
+    "courtesy": "Photo courtesy: Camilo Nirmal Jayapet Raphael",
+    "focal": [
+     89.8,
+     49.4
+    ]
+   },
+   "headsmall": true
+  },
+  {
+   "kind": "photo",
+   "dur": 8,
+   "tr": "slide",
+   "photo": {
+    "pid": "P03",
+    "src": "assets/images/photos/P03.jpg",
+    "ar": 0.75,
+    "year": "18 June 2023",
+    "event": "Opening of the new Sunday School building",
+    "sub": "Mr. Melchi Williams at the ceremonial lighting of the lamp",
+    "courtesy": "Photo courtesy: CSI St. Peter's Church, Dasarpuram, Thiruninravur",
+    "focal": null
+   }
+  },
+  {
+   "kind": "year",
+   "dur": 6,
+   "tr": "wipe",
+   "label": "STILL AMONG US",
+   "year": "2024",
+   "text": "Even in her later years, she remained a [[familiar presence]] in the congregation."
+  },
+  {
+   "kind": "deck",
+   "dur": 11,
+   "tr": "rise",
+   "items": [
+    {
+     "pid": "P11",
+     "src": "assets/images/photos/P11.jpg",
+     "ar": 1.7778,
+     "year": "2024",
+     "event": "At church",
+     "sub": "",
+     "courtesy": "Photo courtesy: CSI St. Peter's Church",
+     "focal": [
+      31.2,
+      30.8
+     ]
+    },
+    {
+     "pid": "P12",
+     "src": "assets/images/photos/P12.jpg",
+     "ar": 0.5625,
+     "year": "2024",
+     "event": "Church function",
+     "sub": "Mrs. Prema Rani alongside Rev. Josu",
+     "courtesy": "Photo courtesy: CSI St. Peter's Church",
+     "focal": [
+      60.0,
+      48.1
+     ]
+    },
+    {
+     "pid": "P13",
+     "src": "assets/images/photos/P13.jpg",
+     "ar": 1.7778,
+     "year": "2024",
+     "event": "Seated alongside church members",
+     "sub": "",
+     "courtesy": "Photo courtesy: CSI St. Peter's Church",
+     "focal": [
+      31.2,
+      30.8
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "kinetic",
+   "dur": 6,
+   "tr": "fade",
+   "text": "These are among the moments through which [[we remember her]]."
+  },
+  {
+   "kind": "farewell",
+   "dur": 9,
+   "tr": "iris",
+   "src": "assets/images/portrait.jpg",
+   "lines": [
+    "A life remembered.",
+    "A teacher remembered.",
+    "A fellow member of the congregation remembered."
+   ],
+   "credit": "2021 · Photo courtesy: Camilo Nirmal Jayapet Raphael"
+  },
+  {
+   "kind": "verse",
+   "dur": 9,
+   "tr": "fade",
+   "name": "Prema Rani Melchi Williams",
+   "dates": "1940 — 2026",
+   "verse": "“I have fought a good fight, I have finished my course, I have kept the faith.”",
+   "ref": "2 Timothy 4:7 (KJV)"
+  },
+  {
+   "kind": "kinetic",
+   "dur": 7,
+   "tr": "fade",
+   "text": "With heartfelt condolences to Mr. Melchi Williams, their children, grandchildren and the bereaved family.",
+   "sub": "[[May God grant them comfort and peace.]]",
+   "small": true
+  },
+  {
+   "kind": "honour",
+   "dur": 8,
+   "tr": "iris",
+   "pre": "Beyond The Vote",
+   "text": "honours the life of",
+   "name": "Mrs. Prema Rani Melchi Williams",
+   "dates": "1940 — 2026"
+  }
+ ],
+ "credits": [
+  "Mr. Harrison John Jayakumar",
+  "Mr. Sethurajan",
+  "CSI St. Peter's Church",
+  "Ms. Preetha James",
+  "Mr. Titus Raja",
+  "Ms. Jansi Benjamin",
+  "Mr. Jayapet Raphael",
+  "Ms. Helen Samuel",
+  "Mr. Melchi Williams's Facebook page",
+  "Camilo Nirmal Jayapet Raphael"
+ ],
+ "gratitude": "With gratitude to the families, individuals and church community who preserved and shared these photographs."
+}
