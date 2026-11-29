@@ -1,0 +1,88 @@
+{
+  "_help": "Edit this file to update the page without touching the video. funeral.state: tentative | confirmed | updated | concluded | hidden",
+  "name": "Prema Rani Melchi Williams",
+  "dates": "09 July 1940 — 28 November 2026",
+  "intro": "A life of faith, family, teaching and fellowship.",
+  "video": {
+    "hd": "assets/video/PREMA_RANI_MEMORIAL_1080x1920.mp4",
+    "sd": "assets/video/PREMA_RANI_MEMORIAL_720x1280.mp4",
+    "poster": "assets/images/MEMORIAL_POSTER.jpg",
+    "duration_label": "6 minutes · plays without sound"
+  },
+  "funeral": {
+    "state": "tentative",
+    "title": "Funeral Service",
+    "date": "Monday, 30 November 2026",
+    "venue": "CSI St. Peter's Church, Dasarpuram, Thiruninravur",
+    "time": "9:00 AM",
+    "notes": {
+      "tentative": "Expected time: 9:00 AM. Time subject to confirmation. Kindly verify with the family or church before attending.",
+      "confirmed": "Time confirmed by the family.",
+      "updated": "The service details have been updated. Kindly verify with the family or church before attending.",
+      "concluded": "The funeral service was held on Monday, 30 November 2026, at CSI St. Peter's Church, Dasarpuram, Thiruninravur."
+    }
+  },
+  "credits": [
+    {
+      "year": "1995",
+      "event": "Pastorate Committee Secretary",
+      "courtesy": "Mr. Harrison John Jayakumar"
+    },
+    {
+      "year": "1995",
+      "event": "Wedding of Mr. Titus Raja",
+      "courtesy": "Mr. Titus Raja"
+    },
+    {
+      "year": "1995",
+      "event": "Wedding reception of Mr. Benjamin Raphael and Ms. Jansi",
+      "courtesy": "Ms. Jansi Benjamin"
+    },
+    {
+      "year": "1996",
+      "event": "Christmas Celebration, 29 December 1996",
+      "courtesy": "Mr. Sethurajan"
+    },
+    {
+      "year": "1998",
+      "event": "Vacation Bible School, CSI St. Peter's Church, Dasarpuram",
+      "courtesy": "Mr. Jayapet Raphael"
+    },
+    {
+      "year": "1999",
+      "event": "Housewarming of Dr. Samuel Jayachandran",
+      "courtesy": "Ms. Helen Samuel"
+    },
+    {
+      "year": "1999",
+      "event": "Family and friends",
+      "courtesy": "Ms. Preetha James"
+    },
+    {
+      "year": "2018",
+      "event": "At home",
+      "courtesy": "Mr. Melchi Williams's Facebook page"
+    },
+    {
+      "year": "2021",
+      "event": "At the betrothal of Camilo Nirmal Jayapet Raphael",
+      "courtesy": "Camilo Nirmal Jayapet Raphael"
+    },
+    {
+      "year": "2022",
+      "event": "Visiting Ms. Angeline Manohran",
+      "courtesy": "Camilo Nirmal Jayapet Raphael"
+    },
+    {
+      "year": "2023",
+      "event": "Opening of the new Sunday School building, 18 June 2023",
+      "courtesy": "CSI St. Peter's Church, Dasarpuram, Thiruninravur"
+    },
+    {
+      "year": "2024",
+      "event": "Church functions (three photographs)",
+      "courtesy": "CSI St. Peter's Church"
+    }
+  ],
+  "gratitude": "With gratitude to the families, individuals and church community who preserved and shared these photographs."
+}
