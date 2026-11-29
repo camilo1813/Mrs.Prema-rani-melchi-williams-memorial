@@ -160,7 +160,7 @@
   var PA='<path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/>', PL='<path d="M8 5.5v13l11-6.5z"/>';
   function togglePause() { paused = !paused; frame.classList.toggle('paused', paused); document.querySelector('#bpause svg').innerHTML = paused ? PL : PA; }
 
-  fetch('memories.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (d) {
+  fetch('memories.json?v=20261130b', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (d) {
     DATA = d; var acc = 0; d.scenes.forEach(function (s) { starts.push(acc); acc += s.dur; }); total = acc;
     document.getElementById('grat').textContent = d.gratitude;
     document.getElementById('credits').innerHTML = d.credits.map(function (c) { return '<li>' + esc(c) + '</li>'; }).join('');
