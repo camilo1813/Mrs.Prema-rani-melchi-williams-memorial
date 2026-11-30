@@ -203,3 +203,4 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 
 .music-credit{font-size:3em;font-style:italic;color:var(--muted);opacity:.85;margin:2.4em 0 0}
 #bmute svg{fill:none}
+.privacy{font-size:2.6em;color:var(--muted);opacity:.7;margin:3em 0 0;font-style:italic}

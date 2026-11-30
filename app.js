@@ -1,6 +1,24 @@
 (function () {
   var frame = document.getElementById('frame'), cover = document.getElementById('cover'), player = document.getElementById('player'),
       endc = document.getElementById('end'), box = document.getElementById('scenes'), bar = document.getElementById('bar');
+  // ---------- anonymous analytics (Umami: no cookies, no full IP stored) ----------
+  var T0 = Date.now(), watched = 0, sentPct = {}, began = false, model = '';
+  function track(name, data) { try { if (window.umami && window.umami.track) window.umami.track(name, data); } catch (e) {} }
+  function secs(ms) { return Math.round(ms / 1000); }
+  (function deviceInfo() {
+    var ua = navigator.userAgent || '';
+    if (/iPhone/.test(ua)) model = 'iPhone (iOS ' + ((ua.match(/OS (\d+[_\d]*)/) || [, '?'])[1]).replace(/_/g, '.') + ')';
+    else if (/iPad/.test(ua)) model = 'iPad';
+    var done = function () { var t = 0, iv = setInterval(function () { if (window.umami && window.umami.identify) { clearInterval(iv); try { window.umami.identify({ device_model: model || 'unknown' }); } catch (e) {} } else if (++t > 40) clearInterval(iv); }, 250); };
+    try {
+      if (navigator.userAgentData && navigator.userAgentData.getHighEntropyValues) {
+        navigator.userAgentData.getHighEntropyValues(['model', 'platformVersion']).then(function (v) {
+          if (v.model) model = v.model + ' (' + (v.platform || '') + ' ' + (v.platformVersion || '') + ')'; else if (!model) model = (v.platform || 'desktop');
+          done();
+        }).catch(done);
+      } else done();
+    } catch (e) { done(); }
+  })();
   var music = document.getElementById('music'), muted = false;
   function mplay() { try { var p = music.play(); if (p && p.catch) p.catch(function () {}); } catch (e) {} }
   var DATA = null, idx = -1, elapsed = 0, last = 0, paused = false, running = false, starts = [], total = 0;
@@ -143,27 +161,30 @@
     if (!running) return;
     var dt = last ? Math.min(.1, (t - last) / 1000) : 0; last = t;
     if (!paused) {
-      elapsed += dt;
+      elapsed += dt; watched += dt;
+      var pct = (starts[idx] + elapsed) / total;
+      [25, 50, 75].forEach(function (q) { if (pct * 100 >= q && !sentPct[q]) { sentPct[q] = 1; track('watched-' + q + '%', { secs: Math.round(watched) }); } });
       bar.style.transform = 'scaleX(' + Math.min(1, (starts[idx] + elapsed) / total).toFixed(4) + ')';
       if (elapsed >= DATA.scenes[idx].dur) { if (idx + 1 < DATA.scenes.length) show(idx + 1); else return finish(); }
     }
     requestAnimationFrame(loop);
   }
   function start() {
+    track(began ? 'replay' : 'begin', { model: model || 'unknown' }); began = true; watched = 0; sentPct = {};
     cover.hidden = true; endc.hidden = true; player.hidden = false; box.innerHTML = '';
     paused = false; frame.classList.remove('paused'); running = true; last = 0; show(0); requestAnimationFrame(loop);
     music.currentTime = 0; music.muted = muted; mplay();
     var el = document.documentElement;
     try { if (el.requestFullscreen && !document.fullscreenElement) el.requestFullscreen({ navigationUI: 'hide' }).catch(function () {}); } catch (e) {}
   }
-  function finish() { running = false; player.hidden = true; endc.hidden = false; frame.scrollLeft = 0; frame.scrollTop = 0; }
-  function close() { music.pause(); running = false; player.hidden = true; endc.hidden = true; cover.hidden = false;
+  function finish() { if (!sentPct[100]) { sentPct[100] = 1; track('watched-100%', { secs: Math.round(watched) }); } running = false; player.hidden = true; endc.hidden = false; frame.scrollLeft = 0; frame.scrollTop = 0; }
+  function close() { track('close', { scene: idx + 1, secs: Math.round(watched) }); music.pause(); running = false; player.hidden = true; endc.hidden = true; cover.hidden = false;
     try { if (document.fullscreenElement) document.exitFullscreen(); } catch (e) {} }
   function jump(d) { var n = idx + d; if (n < 0) n = 0; if (n >= DATA.scenes.length) return finish(); show(n); try { music.currentTime = starts[n]; } catch (e) {} }
   var PA='<path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/>', PL='<path d="M8 5.5v13l11-6.5z"/>';
-  function togglePause() { paused = !paused; frame.classList.toggle('paused', paused); if (paused) music.pause(); else if (!music.ended) mplay(); document.querySelector('#bpause svg').innerHTML = paused ? PL : PA; }
+  function togglePause() { paused = !paused; track(paused ? 'pause' : 'resume', { scene: idx + 1 }); frame.classList.toggle('paused', paused); if (paused) music.pause(); else if (!music.ended) mplay(); document.querySelector('#bpause svg').innerHTML = paused ? PL : PA; }
 
-  fetch('memories.json?v=20261130e', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (d) {
+  fetch('memories.json?v=20261130f', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (d) {
     DATA = d; var acc = 0; d.scenes.forEach(function (s) { starts.push(acc); acc += s.dur; }); total = acc;
     document.getElementById('grat').textContent = d.gratitude;
     document.getElementById('credits').innerHTML = d.credits.map(function (c) { return '<li>' + esc(c) + '</li>'; }).join('');
@@ -185,11 +206,21 @@
   document.getElementById('tprev').addEventListener('click', function () { if (!paused) jump(-1); else togglePause(); });
   document.getElementById('bpause').addEventListener('click', togglePause);
   document.getElementById('bclose').addEventListener('click', close);
-  document.getElementById('bmute').addEventListener('click', function () { muted = !muted; music.muted = muted; this.style.opacity = muted ? .45 : 1; });
+  document.getElementById('bmute').addEventListener('click', function () { muted = !muted; music.muted = muted; track(muted ? 'mute' : 'unmute'); this.style.opacity = muted ? .45 : 1; });
   document.addEventListener('keydown', function (e) {
     if (player.hidden) return;
     if (e.key === 'ArrowRight') jump(1); else if (e.key === 'ArrowLeft') jump(-1); else if (e.key === ' ') { e.preventDefault(); togglePause(); } else if (e.key === 'Escape') close();
   });
   window.__mem = { show: function (i) { show(i); }, n: function () { return DATA ? DATA.scenes.length : 0; } };
-  document.addEventListener('visibilitychange', function () { if (document.hidden && running && !paused) togglePause(); });
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) track('leave', { on_page: secs(Date.now() - T0), watched: Math.round(watched) });
+    if (document.hidden && running && !paused) togglePause();
+  });
+  var film = document.getElementById('filmlink'); if (film) film.addEventListener('click', function () { track('film-open'); });
+  var sh = document.getElementById('share');
+  if (sh) sh.addEventListener('click', function () {
+    var url = location.origin + location.pathname + '?ref=share', title = 'In Loving Memory · Mrs. Prema Rani Melchi Williams';
+    if (navigator.share) { navigator.share({ title: title, text: title, url: url }).then(function () { track('share', { method: 'native' }); }).catch(function () {}); }
+    else { track('share', { method: 'whatsapp' }); window.open('https://wa.me/?text=' + encodeURIComponent(title + ' ' + url), '_blank'); }
+  });
 })();
