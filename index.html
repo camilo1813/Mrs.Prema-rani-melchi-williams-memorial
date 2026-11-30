@@ -10,15 +10,23 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="canonical" href="https://camilo1813.github.io/Mrs.Prema-rani-melchi-williams-memorial/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="In Loving Memory · Prema Rani Melchi Williams">
-<meta property="og:description" content="09 July 1940 — 28 November 2026. A life of faith, family, teaching and fellowship.">
-<meta property="og:image" content="https://camilo1813.github.io/Mrs.Prema-rani-melchi-williams-memorial/assets/images/WHATSAPP_LINK_PREVIEW.jpg">
+<meta property="og:site_name" content="In Loving Memory">
+<meta property="og:title" content="In Loving Memory · Mrs. Prema Rani Melchi Williams">
+<meta property="og:description" content="09 July 1940 — 28 November 2026. Tap to watch the memories: a life of faith, family, teaching and fellowship.">
+<meta property="og:url" content="https://camilo1813.github.io/Mrs.Prema-rani-melchi-williams-memorial/">
+<meta property="og:image" content="https://camilo1813.github.io/Mrs.Prema-rani-melchi-williams-memorial/assets/images/og-memorial-v2.jpg">
+<meta property="og:image:secure_url" content="https://camilo1813.github.io/Mrs.Prema-rani-melchi-williams-memorial/assets/images/og-memorial-v2.jpg">
+<meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:url" content="https://camilo1813.github.io/Mrs.Prema-rani-melchi-williams-memorial/">
+<meta property="og:image:alt" content="Mrs. Prema Rani Melchi Williams, 1940–2026">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="In Loving Memory · Mrs. Prema Rani Melchi Williams">
+<meta name="twitter:description" content="09 July 1940 — 28 November 2026. Tap to watch the memories.">
+<meta name="twitter:image" content="https://camilo1813.github.io/Mrs.Prema-rani-melchi-williams-memorial/assets/images/og-memorial-v2.jpg">
 <link rel="preload" href="assets/images/portrait.jpg" as="image">
-<link rel="stylesheet" href="styles.css?v=20261130b">
+<link rel="image_src" href="https://camilo1813.github.io/Mrs.Prema-rani-melchi-williams-memorial/assets/images/og-memorial-v2.jpg">
+<link rel="stylesheet" href="styles.css?v=20261130c">
 </head>
 <body>
 <div id="stage">
@@ -42,12 +50,14 @@
     </section>
 
     <!-- PLAYER -->
+    <audio id="music" src="assets/audio/remembrance.m4a" preload="auto" playsinline></audio>
     <div id="player" hidden>
       <div class="bar"><span id="bar"></span></div>
       <div id="scenes"></div>
       <button class="tap prev" id="tprev" aria-label="Previous"></button>
       <button class="tap next" id="tnext" aria-label="Next"></button>
       <div class="ctrl">
+        <button id="bmute" aria-label="Mute music"><svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zM16 8.5a5 5 0 010 7M18.5 6a8.5 8.5 0 010 12" fill="none" stroke="#efe8da" stroke-width="1.6"/></svg></button>
         <button id="bpause" aria-label="Pause"><svg viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button>
         <button id="bclose" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6.4 5l12.6 12.6-1.4 1.4L5 6.4zM17.6 5L19 6.4 6.4 19 5 17.6z"/></svg></button>
       </div>
@@ -58,6 +68,7 @@
       <p class="eyebrow">Photographs</p>
       <p class="grat" id="grat"></p>
       <ul id="credits"></ul>
+      <p class="music-credit">Music: “Remembrance”, an original instrumental composed for this memorial</p>
       <div class="endbtns">
         <button id="replay" class="pill gold">Watch again</button>
         <a class="pill" href="assets/video/PREMA_RANI_MEMORIAL_1080x1920.mp4">Memorial film (MP4)</a>
@@ -71,6 +82,6 @@
   </div>
 </div>
 <noscript><p style="color:#efe8da;text-align:center;font-family:serif;padding:20px">Please enable JavaScript to view the memories, or <a style="color:#c4a366" href="assets/video/PREMA_RANI_MEMORIAL_1080x1920.mp4">watch the memorial film</a>.</p></noscript>
-<script src="app.js?v=20261130b"></script>
+<script src="app.js?v=20261130c"></script>
 </body>
 </html>

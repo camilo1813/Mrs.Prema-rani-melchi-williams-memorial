@@ -1,6 +1,8 @@
 (function () {
   var frame = document.getElementById('frame'), cover = document.getElementById('cover'), player = document.getElementById('player'),
       endc = document.getElementById('end'), box = document.getElementById('scenes'), bar = document.getElementById('bar');
+  var music = document.getElementById('music'), muted = false;
+  function mplay() { try { var p = music.play(); if (p && p.catch) p.catch(function () {}); } catch (e) {} }
   var DATA = null, idx = -1, elapsed = 0, last = 0, paused = false, running = false, starts = [], total = 0;
 
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
@@ -150,17 +152,18 @@
   function start() {
     cover.hidden = true; endc.hidden = true; player.hidden = false; box.innerHTML = '';
     paused = false; frame.classList.remove('paused'); running = true; last = 0; show(0); requestAnimationFrame(loop);
+    music.currentTime = 0; music.muted = muted; mplay();
     var el = document.documentElement;
     try { if (el.requestFullscreen && !document.fullscreenElement) el.requestFullscreen({ navigationUI: 'hide' }).catch(function () {}); } catch (e) {}
   }
-  function finish() { running = false; player.hidden = true; endc.hidden = false; }
-  function close() { running = false; player.hidden = true; endc.hidden = true; cover.hidden = false;
+  function finish() { running = false; player.hidden = true; endc.hidden = false; frame.scrollLeft = 0; frame.scrollTop = 0; }
+  function close() { music.pause(); running = false; player.hidden = true; endc.hidden = true; cover.hidden = false;
     try { if (document.fullscreenElement) document.exitFullscreen(); } catch (e) {} }
-  function jump(d) { var n = idx + d; if (n < 0) n = 0; if (n >= DATA.scenes.length) return finish(); show(n); }
+  function jump(d) { var n = idx + d; if (n < 0) n = 0; if (n >= DATA.scenes.length) return finish(); show(n); try { music.currentTime = starts[n]; } catch (e) {} }
   var PA='<path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/>', PL='<path d="M8 5.5v13l11-6.5z"/>';
-  function togglePause() { paused = !paused; frame.classList.toggle('paused', paused); document.querySelector('#bpause svg').innerHTML = paused ? PL : PA; }
+  function togglePause() { paused = !paused; frame.classList.toggle('paused', paused); if (paused) music.pause(); else if (!music.ended) mplay(); document.querySelector('#bpause svg').innerHTML = paused ? PL : PA; }
 
-  fetch('memories.json?v=20261130b', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (d) {
+  fetch('memories.json?v=20261130c', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (d) {
     DATA = d; var acc = 0; d.scenes.forEach(function (s) { starts.push(acc); acc += s.dur; }); total = acc;
     document.getElementById('grat').textContent = d.gratitude;
     document.getElementById('credits').innerHTML = d.credits.map(function (c) { return '<li>' + esc(c) + '</li>'; }).join('');
@@ -182,6 +185,7 @@
   document.getElementById('tprev').addEventListener('click', function () { if (!paused) jump(-1); else togglePause(); });
   document.getElementById('bpause').addEventListener('click', togglePause);
   document.getElementById('bclose').addEventListener('click', close);
+  document.getElementById('bmute').addEventListener('click', function () { muted = !muted; music.muted = muted; this.style.opacity = muted ? .45 : 1; });
   document.addEventListener('keydown', function (e) {
     if (player.hidden) return;
     if (e.key === 'ArrowRight') jump(1); else if (e.key === 'ArrowLeft') jump(-1); else if (e.key === ' ') { e.preventDefault(); togglePause(); } else if (e.key === 'Escape') close();

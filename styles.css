@@ -8,9 +8,9 @@
 html,body{margin:0;height:100%;background:#000;color:var(--ivory);overflow:hidden;overscroll-behavior:none}
 body{font-family:Crimson,Georgia,serif;-webkit-text-size-adjust:100%}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
-#stage{position:fixed;inset:0;display:grid;place-items:center;background:#000}
+#stage{position:fixed;inset:0;display:grid;place-items:center;background:#000;overflow:hidden;overflow:clip}
 /* 9:16 frame — 1em = 1% of frame width */
-#frame{position:relative;overflow:hidden;background:var(--bg);
+#frame{position:relative;overflow:hidden;overflow:clip;background:var(--bg);
   width:min(100vw,56.25vh);height:min(177.78vw,100vh);font-size:min(1vw,.5625vh);
   width:min(100vw,56.25dvh);height:min(177.78vw,100dvh);font-size:min(1vw,.5625dvh)}
 @media (max-aspect-ratio:9/16){#frame{height:100vh;height:100dvh}}
@@ -196,3 +196,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 @media (prefers-reduced-motion:reduce){
   .aurora i,.card img,.cv-photo img{animation:none!important}
 }
+
+.music-credit{font-size:3em;font-style:italic;color:var(--muted);opacity:.85;margin:2.4em 0 0}
+#bmute svg{fill:none}
