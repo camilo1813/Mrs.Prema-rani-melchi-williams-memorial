@@ -10,14 +10,14 @@
     "duration_label": "6 minutes · plays without sound"
   },
   "funeral": {
-    "state": "tentative",
+    "state": "confirmed",
     "title": "Funeral Service",
     "date": "Monday, 30 November 2026",
     "venue": "CSI St. Peter's Church, Dasarpuram, Thiruninravur",
     "time": "9:00 AM",
     "notes": {
       "tentative": "Expected time: 9:00 AM. Time subject to confirmation. Kindly verify with the family or church before attending.",
-      "confirmed": "Time confirmed by the family.",
+      "confirmed": "The funeral service starts at 9:00 AM today, Monday 30 November 2026, at CSI St. Peter's Church, Dasarpuram, Thiruninravur.",
       "updated": "The service details have been updated. Kindly verify with the family or church before attending.",
       "concluded": "The funeral service was held on Monday, 30 November 2026, at CSI St. Peter's Church, Dasarpuram, Thiruninravur."
     }

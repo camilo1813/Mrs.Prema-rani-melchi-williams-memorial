@@ -471,15 +471,15 @@
   },
   {
    "kind": "farewell",
-   "dur": 9,
+   "dur": 10,
    "tr": "iris",
-   "src": "assets/images/portrait.jpg",
+   "src": "assets/images/memorial-portrait.jpg",
    "lines": [
     "A life remembered.",
     "A teacher remembered.",
     "A fellow member of the congregation remembered."
    ],
-   "credit": "2021 · Photo courtesy: Camilo Nirmal Jayapet Raphael"
+   "credit": ""
   },
   {
    "kind": "verse",

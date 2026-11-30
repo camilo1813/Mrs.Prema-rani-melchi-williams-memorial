@@ -109,8 +109,8 @@
       return h + '</div>';
     },
     farewell: function (s) {
-      var h = '<div class="center">' + a('<div class="card pcard" style="width:52em;--kd:10s;--fx:50%;--fy:40%"><img src="' + s.src + '" alt="Mrs. Prema Rani Melchi Williams"></div>', .2, 'ap') +
-        a('<p class="cc" style="font-size:3.2em;font-style:italic;color:var(--muted);margin:1.4em 0 3em">' + esc(s.credit) + '</p>', 1);
+      var h = '<div class="center">' + a('<div class="card pcard mem" style="--kd:12s;--fx:50%;--fy:25%"><img src="' + s.src + '" alt="Mrs. Prema Rani Melchi Williams"></div>', .2, 'ap') +
+        (s.credit ? a('<p class="cc" style="font-size:3.2em;font-style:italic;color:var(--muted);margin:1.4em 0 0">' + esc(s.credit) + '</p>', 1) : '') + '<div style="height:3em"></div>';
       s.lines.forEach(function (l, i) { h += '<p class="k2" style="margin:.35em 0 0">' + words(l, 1.4 + i * 1.3).html + '</p>'; });
       return h + '</div>';
     },
@@ -163,12 +163,12 @@
   var PA='<path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/>', PL='<path d="M8 5.5v13l11-6.5z"/>';
   function togglePause() { paused = !paused; frame.classList.toggle('paused', paused); if (paused) music.pause(); else if (!music.ended) mplay(); document.querySelector('#bpause svg').innerHTML = paused ? PL : PA; }
 
-  fetch('memories.json?v=20261130c', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (d) {
+  fetch('memories.json?v=20261130d', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (d) {
     DATA = d; var acc = 0; d.scenes.forEach(function (s) { starts.push(acc); acc += s.dur; }); total = acc;
     document.getElementById('grat').textContent = d.gratitude;
     document.getElementById('credits').innerHTML = d.credits.map(function (c) { return '<li>' + esc(c) + '</li>'; }).join('');
     // preload photos
-    d.scenes.forEach(function (s) { [s.photo].concat(s.items || []).forEach(function (p) { if (p && p.src) { var im = new Image(); im.src = p.src; } }); });
+    window.__imgs = []; d.scenes.forEach(function (s) { [s.photo, s.src ? { src: s.src } : null].concat(s.items || []).forEach(function (p) { if (p && p.src) { var im = new Image(); im.decoding = 'async'; im.src = p.src; if (im.decode) im.decode().catch(function () {}); window.__imgs.push(im); } }); });
   });
   fetch('memorial-config.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (c) {
     var f = c.funeral || {}, conf = f.state === 'confirmed' || f.state === 'updated';
@@ -179,7 +179,7 @@
     document.getElementById('fnote').textContent = (f.notes || {})[f.state] || '';
   }).catch(function () {});
 
-  document.getElementById('begin').addEventListener('click', function () { if (DATA) start(); });
+  document.getElementById('begin').addEventListener('click', function () { if (!DATA) return; var go = function () { start(); }; if (document.fonts && document.fonts.ready) { start(); } else go(); });
   document.getElementById('replay').addEventListener('click', start);
   document.getElementById('tnext').addEventListener('click', function () { if (!paused) jump(1); else togglePause(); });
   document.getElementById('tprev').addEventListener('click', function () { if (!paused) jump(-1); else togglePause(); });
